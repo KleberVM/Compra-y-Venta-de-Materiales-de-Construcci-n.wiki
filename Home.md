@@ -1,6 +1,6 @@
 # Plataforma de Compra y Venta de Materiales de Construcción
 
-## Introducción
+## 1. Introducción
 
 Bienvenidos a la wiki del proyecto de Plataforma de Compra y Venta de Materiales de Construcción. Este proyecto tiene como objetivo desarrollar una plataforma en línea que permita a los usuarios vender y comprar materiales de construcción de forma sencilla y eficiente. El proyecto está organizado bajo la metodología Scrum, lo que nos permite gestionar el trabajo en ciclos cortos de desarrollo (sprints), adaptarnos a cambios y entregar valor de manera continua.
 
